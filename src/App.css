@@ -1,0 +1,198 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #111827;
+  color: #f9fafb;
+}
+
+#root {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 40px 16px;
+}
+
+.app {
+  width: 100%;
+  max-width: 800px;
+  background: #1f2937;
+  border-radius: 20px;
+  padding: 28px;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.35);
+}
+
+h1 {
+  text-align: center;
+  margin: 0 0 10px;
+  font-size: 3rem;
+}
+
+.subtitle {
+  text-align: center;
+  color: #cbd5e1;
+  margin-bottom: 24px;
+}
+
+.form-row,
+.search-row,
+.filter-row {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 16px;
+  flex-wrap: wrap;
+}
+
+.form-row input,
+.search-row input,
+.edit-input {
+  flex: 1;
+  min-width: 200px;
+  padding: 12px 14px;
+  border: 1px solid #475569;
+  border-radius: 10px;
+  background: #111827;
+  color: white;
+  font-size: 15px;
+}
+
+.form-row input:focus,
+.search-row input:focus,
+.edit-input:focus {
+  outline: none;
+  border-color: #60a5fa;
+}
+
+button {
+  border: none;
+  border-radius: 10px;
+  padding: 10px 14px;
+  cursor: pointer;
+  font-size: 14px;
+  transition: 0.2s ease;
+}
+
+.add-btn {
+  background: #3b82f6;
+  color: white;
+}
+
+.add-btn:hover {
+  background: #2563eb;
+}
+
+.list {
+  list-style: none;
+  padding: 0;
+  margin: 20px 0;
+}
+
+.book-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  background: #111827;
+  border: 1px solid #374151;
+  border-radius: 14px;
+  padding: 14px 16px;
+  margin-bottom: 12px;
+}
+
+.book-item.read {
+  border-color: #22c55e;
+  background: rgba(34, 197, 94, 0.12);
+}
+
+.book-title {
+  flex: 1;
+  cursor: pointer;
+  font-size: 16px;
+  line-height: 1.5;
+}
+
+.book-title.read {
+  text-decoration: line-through;
+  color: #9ca3af;
+}
+
+.book-actions {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.read-btn {
+  background: #0ea5e9;
+  color: white;
+}
+
+.read-btn:hover {
+  background: #0284c7;
+}
+
+.edit-btn {
+  background: #f59e0b;
+  color: white;
+}
+
+.edit-btn:hover {
+  background: #d97706;
+}
+
+.save-btn {
+  background: #22c55e;
+  color: white;
+}
+
+.save-btn:hover {
+  background: #16a34a;
+}
+
+.delete-btn {
+  background: #ef4444;
+  color: white;
+}
+
+.delete-btn:hover {
+  background: #dc2626;
+}
+
+.filter-row {
+  justify-content: center;
+  margin-top: 18px;
+}
+
+.filter-btn {
+  background: transparent;
+  color: white;
+  border: 1px solid #475569;
+}
+
+.filter-btn:hover {
+  background: #334155;
+}
+
+.filter-btn.active {
+  background: #3b82f6;
+  border: 1px solid #3b82f6;
+}
+
+.clear-btn {
+  background: #7c3aed;
+  color: white;
+}
+
+.clear-btn:hover {
+  background: #6d28d9;
+}
+
+.empty-text {
+  text-align: center;
+  color: #94a3b8;
+  margin-top: 24px;
+}
